@@ -4,7 +4,7 @@ pipeline {
     stages {
         stage('Build') {
             steps {
-                git 'https://github.com/geraldinelee-ra/surveillance-app.git'
+                git branch: 'main', url: 'https://github.com/geraldinelee-ra/surveillance-app.git'
                 echo 'Build stage completed.'
             }
         }
